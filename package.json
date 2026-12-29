@@ -1,0 +1,15 @@
+{
+  "name": "n8n-property-listing-importer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turns property brochures and price sheets in Google Drive into WordPress listing drafts.",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "luxon": "^3.7.2"
+  }
+}
